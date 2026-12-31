@@ -1,0 +1,254 @@
+Усе з polyhaven.com, ліцензія CC0. Текстури 1K: color.jpg, normal.jpg (OpenGL), arm.jpg (R затінення, G шорсткість, B метал).
+
+res://assets/models/Barrel_01/Barrel_01.gltf
+res://assets/models/SchoolChair_01/SchoolChair_01.gltf
+res://assets/models/barrel_03/barrel_03.gltf
+res://assets/models/barrel_stove/barrel_stove.gltf
+res://assets/models/bolt_action_rifle_7_62/bolt_action_rifle_7_62.gltf
+res://assets/models/concrete_road_barrier/concrete_road_barrier.gltf
+res://assets/models/covered_car/covered_car.gltf
+res://assets/models/dead_tree_trunk/dead_tree_trunk.gltf
+res://assets/models/dead_tree_trunk_02/dead_tree_trunk_02.gltf
+res://assets/models/dry_branches_medium_01/dry_branches_medium_01.gltf
+res://assets/models/fern_02/fern_02.gltf
+res://assets/models/grass_medium_01/grass_medium_01.gltf
+res://assets/models/modular_chainlink_fence/modular_chainlink_fence.gltf
+res://assets/models/modular_electricity_poles/modular_electricity_poles.gltf
+res://assets/models/old_tyre/old_tyre.gltf
+res://assets/models/rock_07/rock_07.gltf
+res://assets/models/rock_moss_set_01/rock_moss_set_01.gltf
+res://assets/models/service_pistol/service_pistol.gltf
+res://assets/models/shrub_01/shrub_01.gltf
+res://assets/models/street_lamp_01/street_lamp_01.gltf
+res://assets/models/tree_stump_01/tree_stump_01.gltf
+res://assets/models/vintage_oil_lamp/vintage_oil_lamp.gltf
+res://assets/models/wooden_crate_01/wooden_crate_01.gltf
+res://assets/sky/kloppenheim_06_puresky.hdr
+res://assets/sky/overcast_soil_puresky.hdr
+res://assets/textures/asphalt_02/color.jpg
+res://assets/textures/bark_brown_02/color.jpg
+res://assets/textures/brick_4/color.jpg
+res://assets/textures/brown_mud_leaves_01/color.jpg
+res://assets/textures/concrete_floor_worn_001/color.jpg
+res://assets/textures/concrete_wall_008/color.jpg
+res://assets/textures/corrugated_iron/color.jpg
+res://assets/textures/cracked_concrete_wall/color.jpg
+res://assets/textures/dirty_concrete/color.jpg
+res://assets/textures/floor_tiles_06/color.jpg
+res://assets/textures/forest_ground_04/color.jpg
+res://assets/textures/forest_leaves_02/color.jpg
+res://assets/textures/green_metal_rust/color.jpg
+res://assets/textures/painted_plaster_wall/color.jpg
+
+== res://assets/people_creatures_props/*.glb, ліцензія CC BY 4.0, автори вказані, масштаб приблизний, перевір оком
+soldier_heavy.glb: боєць у повному спорядженні з автоматом; масштаб 1.15; рухи: Animation 7.8 с, стоїть і цілиться; автор SpatialNeglect, https://sketchfab.com/3d-models/none-9e82fabf26194896b5ad4a364d864eab
+soldier_plain.glb: солдат у камуфляжі без зброї, скелет mixamo; масштаб 0.67; рухи: лише поза, рухи зроби сам; автор joneborden123, https://sketchfab.com/3d-models/none-cc995450452744ec8f852d8bf5f335d6
+mutant_walker.glb: закривавлений мутант, іде; масштаб 0.55; рухи: Take 01 7.0 с; автор giantSwing, https://sketchfab.com/3d-models/none-7394bdf26d664810b42b83153411cf74
+mutant_crawler.glb: мутант, що повзе; масштаб 0.01; рухи: Armature|Armature|mixamo_com|Layer0 4.9 с; автор Elisey, https://sketchfab.com/3d-models/none-a87532a3e89947159cc1303008c06eaf
+crow.glb: ворон, злітає; масштаб 0.006; рухи: root|TakeOff 10.5 с; автор Alexei Ostapenko, https://sketchfab.com/3d-models/none-d5a9b0df4da3493688b63ce42c8a83e2
+shotgun_mr133.glb: помпова рушниця; масштаб 0.004; рухи: Take 001 6.6 с, перезарядка; автор VITALIY MARUSEV, https://sketchfab.com/3d-models/none-567b79c2367e4b0d8090a1bafd7cafcc
+old_building.glb: скан старої будівлі, 15×6×12 м; масштаб 1; автор MrUnity, https://sketchfab.com/3d-models/none-f220479855da4aa0a5bbfda99e5a86e4
+brick_hut.glb: скан цегляної будівлі, можна зайти, 6.5×4×6.3 м; масштаб 0.01; автор Abandoned Scans, https://sketchfab.com/3d-models/none-e48dc73afd864eac9b5a5c73a7ee74ff
+soviet_entrance.glb: скан під'їзду радянського будинку; масштаб 0.15; автор Abandoned Scans, https://sketchfab.com/3d-models/none-09823ece112247408295241a6d0aa4b1
+substation.glb: скан електропідстанції, 11.5×4.5×7 м; масштаб 1; автор MrUnity, https://sketchfab.com/3d-models/none-fd01521490ec4cabba4c89d113fdde23
+gasmask_gp5.glb: протигаз ГП-5; масштаб 0.1; рухи: Take 001 4.6 с; автор MattMakesSwords, https://sketchfab.com/3d-models/none-a4cea22eddbf4e3fa7dd8d622642e635
+geiger.glb: лічильник Гейгера; масштаб 0.5; автор Jonathan Brown, https://sketchfab.com/3d-models/none-22e257503fea4c91af0cbc2ff69f459c
+army_radio.glb: військова радіостанція; масштаб 0.01; автор Lyskilde, https://sketchfab.com/3d-models/none-c932a023509848a0ad284abdc2b1e047
+bus_shelter.glb: покинута зупинка, 3.5×2.5×2 м; масштаб 1; автор Tom, https://sketchfab.com/3d-models/none-ccf5a5e803d041c4b8dde747cbfea088
+Якщо щось звідси є в грі, імена авторів мають бути в титрах.
+
+Шрифти: системні шрифти Windows (Bahnschrift, Cambria, Courier New, Segoe Script), із грою не розповсюджуються.
+
+== res://audio/* : звуки. Синтез (_tools/audio/*.py) + записи з freesound.org, усі під CC0 1.0 (публічне надбання; ліцензію кожного звірено на його сторінці), взято відкриті прослухи HQ, перероблено й змішано ==
+Footsteps_Mountain_Boots_Mud_Mono.wav; автор Nox_Sound, https://freesound.org/s/548384/
+Footsteps_Leaves_Stereo.wav; автор Nox_Sound, https://freesound.org/s/496420/
+Footsteps_Wood_Walk_Mono.wav; автор Nox_Sound, https://freesound.org/s/543685/
+Footsteps on Metal; автор IENBA, https://freesound.org/s/698697/
+FPS Footsteps Loop; автор qubodup, https://freesound.org/s/816019/
+20180208_Boots on asphalt in a parking garage.wav; автор cabled_mess, https://freesound.org/s/563968/
+Splashing Stomps Impacts Shallow Water; автор ChristopherJngs, https://freesound.org/s/861370/
+Foley_Creak_Wood_Floor_Sequence_Stereo; автор Nox_Sound, https://freesound.org/s/822745/
+Footsteps On Metal; автор IENBA, https://freesound.org/s/834029/
+Monster footsteps on gravel; автор AudioPapkin, https://freesound.org/s/712066/
+BODY FALL - V HVY - DIRT; автор leonelmail, https://freesound.org/s/504626/
+Foley_Cloth_Movement_Jacket_96khz.wav; автор Nox_Sound, https://freesound.org/s/555307/
+Centerfire Rifle Gun Shot 01.wav; автор LilMati, https://freesound.org/s/411567/
+Gun_Shot_83; автор SignatureSoundsOrg, https://freesound.org/s/876002/
+Centerfire Rifle Gun Shot 02.wav; автор LilMati, https://freesound.org/s/483536/
+Gun_Shot_86; автор SignatureSoundsOrg, https://freesound.org/s/876005/
+a loud gunshot in the woods; автор florianreichelt, https://freesound.org/s/563015/
+Gun_Shot_87; автор SignatureSoundsOrg, https://freesound.org/s/876006/
+Shotgun Shot 01.wav; автор LilMati, https://freesound.org/s/405504/
+Shotgun Shot 02.wav; автор LilMati, https://freesound.org/s/408099/
+Shotgun Shot 03.wav; автор LilMati, https://freesound.org/s/473846/
+Single Pistol Gunshot 3.wav; автор morganpurkis, https://freesound.org/s/385811/
+Gun_Shot_85; автор SignatureSoundsOrg, https://freesound.org/s/876004/
+Single Pistol Gunshot 3.3.wav; автор morganpurkis, https://freesound.org/s/392229/
+Single Pistol Gunshot 4.2.wav; автор morganpurkis, https://freesound.org/s/391846/
+ak 47 - single shot.mp3; автор ninebilly, https://freesound.org/s/520934/
+Gun Version 2 without forward bolt; автор SuperPhat, https://freesound.org/s/414826/
+Mosin Nagant Bolt Action Cycle; автор Zott820, https://freesound.org/s/370345/
+Pump Action Shotgun; автор awrmacd, https://freesound.org/s/387190/
+load_gun_slow.ogg; автор mchrpt, https://freesound.org/s/660975/
+Assault Rifle Reload; автор qubodup, https://freesound.org/s/815879/
+A rifle being dry fired once; автор serøutōnin--deprivəd, https://freesound.org/s/725402/
+Shell Casing 7.wav; автор NicJonesAudio, https://freesound.org/s/347603/
+A pistol being moved around and handled w/ foley; автор serøutōnin--deprivəd, https://freesound.org/s/725400/
+22lr revolver handling clicking foley; автор serøutōnin--deprivəd, https://freesound.org/s/677159/
+impact-stone-heavy.wav; автор kasparsj, https://freesound.org/s/513694/
+Impact: Stone; автор Sheyvan, https://freesound.org/s/476117/
+Metallic Clang.aif; автор jasonLON, https://freesound.org/s/125404/
+Basic Metal Clang Free; автор AardsReal, https://freesound.org/s/842171/
+Wood impact Single Plank 3; автор Sheyvan, https://freesound.org/s/569723/
+snd_ImpactSmallWood01.wav; автор dorian.mastin, https://freesound.org/s/381617/
+Single Rock hit Dirt.wav; автор worthahep88, https://freesound.org/s/319222/
+Single Rock hit dirt 2.wav; автор worthahep88, https://freesound.org/s/319229/
+Major punch; автор janbezouska, https://freesound.org/s/399183/
+Meat Slime Hit Layer 1; автор qubodup, https://freesound.org/s/877025/
+Meaty Splosh; автор magnuswaker, https://freesound.org/s/528834/
+Meat Slime Hit Layer 2; автор qubodup, https://freesound.org/s/877026/
+Sword stab 4; автор ihitokage, https://freesound.org/s/395365/
+Meat Slime Hit Layer 3; автор qubodup, https://freesound.org/s/877027/
+Glass Break; автор unfa, https://freesound.org/s/221528/
+Glass Breaking; автор AlterKartoffelsack, https://freesound.org/s/465946/
+Glass Shatter  4.wav; автор Greg_Surr, https://freesound.org/s/554566/
+bullet ricochet.wav; автор aust_paul, https://freesound.org/s/30932/
+Ricochet 4.wav; автор saturdaysoundguy, https://freesound.org/s/394187/
+BLLTBy_Bullet Fly By with Ricochet x 4; автор harrisonlace, https://freesound.org/s/886465/
+Fly-by whiz SFX (subsonic); автор modusmogulus, https://freesound.org/s/789222/
+Whizzby; автор Daleonfire, https://freesound.org/s/505238/
+Bone Crunch Fast.wav; автор BrassKnucklesFilms, https://freesound.org/s/192146/
+Violent Crunch.mp3; автор Pancakebees, https://freesound.org/s/680329/
+bone break_5.wav; автор Vinni_R, https://freesound.org/s/630594/
+Body fall_01.wav; автор deleted_user_2104797, https://freesound.org/s/346695/
+Crushed Can.wav; автор husky70, https://freesound.org/s/157300/
+Crushing aluminum can 2.wav; автор nahmandub, https://freesound.org/s/131323/
+cukraus dangtelis62 stoja.mp3; автор ramas26, https://freesound.org/s/149158/
+Wrapping cloth; автор ChuckleNutsDev, https://freesound.org/s/718668/
+Cloth Rip Fast; автор Rudmer_Rotteveel, https://freesound.org/s/591195/
+two shakes of a pill bottle - 2; автор FOSSarts, https://freesound.org/s/762400/
+Swallow Gulp Sound; автор haus.the.child, https://freesound.org/s/829847/
+Small_Flashlight_Click_on_Fast.wav; автор Rudmer_Rotteveel, https://freesound.org/s/502506/
+traditional stamp.wav; автор I.fekry, https://freesound.org/s/470710/
+Stamp.wav; автор abstraktgeneriert, https://freesound.org/s/213003/
+rustling paper.wav; автор keweldog, https://freesound.org/s/181774/
+Male Death Sound; автор Blankened, https://freesound.org/s/554443/
+Voice_AdultMale_PainGrunts_09.wav; автор MrFossy, https://freesound.org/s/547209/
+male_hurt9.ogg; автор micahlg, https://freesound.org/s/413186/
+Damage Hurt ooh!; автор gunpowderstudios, https://freesound.org/s/863709/
+cave dripping.mp3; автор AKkingStudio, https://freesound.org/s/580931/
+door metal big heavy close kinda slam thud echo offmic.wav; автор kyles, https://freesound.org/s/406197/
+Metal Door Slam Heavy Reverb 1; автор Sheyvan, https://freesound.org/s/570004/
+gate big rusty metal door garage open heavy creak rattle.flac; автор kyles, https://freesound.org/s/637583/
+Fall debris (crash); автор xkeril, https://freesound.org/s/703248/
+Debris Step 1; автор magnuswaker, https://freesound.org/s/522097/
+zombie moans.ogg; автор Darsycho, https://freesound.org/s/442123/
+Zombie Groan; автор ChuckChuckGoof, https://freesound.org/s/559558/
+Scary groan from monster; автор SkyRaeVoicing, https://freesound.org/s/363589/
+Zombie Groan 3; автор OwNathan, https://freesound.org/s/754441/
+Zombie Groan 0; автор OwNathan, https://freesound.org/s/754438/
+Voice_Male_Attack_Mono.wav; автор Nox_Sound, https://freesound.org/s/474651/
+S34-26 Man grunts and falls off cliff.wav; автор craigsmith, https://freesound.org/s/675811/
+Rotten Zombie Death; автор scorpion67890, https://freesound.org/s/151710/
+Death Rattle.wav; автор GentlemanWalrus, https://freesound.org/s/516766/
+Masked_Breathing_Raspy_Loop; автор Mediasaur, https://freesound.org/s/788055/
+11-Scratching wood.wav; автор 16HPanskaZavadovsky_Igor, https://freesound.org/s/498508/
+Clawing or Scratching at wood; автор Wigglesworth, https://freesound.org/s/830466/
+Sniffing; автор padpad, https://freesound.org/s/516473/
+Sniffing.wav; автор spookymodem, https://freesound.org/s/202101/
+Monster screech; автор Khrinx, https://freesound.org/s/565024/
+Monster Screech.wav; автор thegoose09, https://freesound.org/s/125388/
+hard breath.wav; автор rezidentevil, https://freesound.org/s/396048/
+Distant Dogs; автор IENBA, https://freesound.org/s/820267/
+Hooded Crow: Cawing; автор Mish7913, https://freesound.org/s/741366/
+CrowOrRaven1.wav; автор iwanPlays, https://freesound.org/s/512781/
+Crack of branch 3.wav; автор deleted_user_2104797, https://freesound.org/s/164472/
+branch break snap crunch nice.wav; автор kyles, https://freesound.org/s/452109/
+Cracking wood; автор JappeHallunken, https://freesound.org/s/501302/
+few small branches snapping, close up, high frequency,H6.wav; автор Bini_trns, https://freesound.org/s/354103/
+Metallic clang; автор tomwilkinson, https://freesound.org/s/568786/
+metal clanging sound; автор lilmochabean24, https://freesound.org/s/798077/
+Train Passing By 146 with Engine, Horn (Distant).mp3; автор FunWithSound, https://freesound.org/s/593082/
+Metallic Groan; автор hinchinbrook, https://freesound.org/s/496836/
+Bending Metal; автор NachtmahrTV, https://freesound.org/s/556714/
+Long Metal creaking; автор AyaDrevis, https://freesound.org/s/878048/
+Creaking Metal.wav; автор Soapuel, https://freesound.org/s/489442/
+Closeup Thunder Strike 01; автор loganzsound, https://freesound.org/s/840628/
+210914 Thunder, crack, pretty close, bit of distortion, urban, TORONTO; автор TRP, https://freesound.org/s/616992/
+230713 Thunder, close crack crash big, mixpre6 AT875r EM272s, Stratfor; автор TRP, https://freesound.org/s/717907/
+Thunder big crack explosive close ms 77mel 190903.flac; автор TRP, https://freesound.org/s/574412/
+Distant Thunder 4; автор Fission9, https://freesound.org/s/581125/
+thunder long tail; автор elmoustachio, https://freesound.org/s/476738/
+thunder.rumble.ogg; автор xUMR, https://freesound.org/s/486557/
+thunder sharp dry crack 2; автор cognito perceptu, https://freesound.org/s/721072/
+AMB_Wind_Howling_empty Church close to window_48kHz.wav; автор Tonmeister88, https://freesound.org/s/557380/
+Howling wind through window in tower; автор tomhannen, https://freesound.org/s/486599/
+grince31.wav; автор ebanse, https://freesound.org/s/415316/
+forest light wind through bare trees winter GREAT FOR FALLING SNOW.fla; автор kyles, https://freesound.org/s/637566/
+Wind in the reed; автор Funkelfang, https://freesound.org/s/844604/
+strong wind on field with rustling reeds; автор Garuda1982, https://freesound.org/s/613960/
+An abandoned house at Route 66, California: roof squeaking noise, micr; автор felix.blume, https://freesound.org/s/639531/
+Drafty door cracks - whistling wind; автор RavenWolfProds, https://freesound.org/s/503677/
+abandoned warehouse; автор Kostrava, https://freesound.org/s/240895/
+AMB_M_City_Rain_Light.wav; автор conleec, https://freesound.org/s/171980/
+dripping rain hitting leaves 2; автор newtad1, https://freesound.org/s/836411/
+Campfire 01; автор HECKFRICKER, https://freesound.org/s/729395/
+fire ambience, flames, crackles, pops, burning; автор ahriik, https://freesound.org/s/508110/
+Storm_Boelo_Heavy_Wind_Gusts_Whistling_5; автор SignatureSoundsOrg, https://freesound.org/s/875997/
+Storm_Boelo_Heavy_Wind_Gusts_3; автор SignatureSoundsOrg, https://freesound.org/s/876000/
+SFX: Heavy Low Wind; автор Sheyvan, https://freesound.org/s/479429/
+Air Raid Siren Alarm; автор Poligonstudio, https://freesound.org/s/412171/
+Piano Keys Smashed Down.wav; автор Tairblenn, https://freesound.org/s/531530/
+Номери й адреси для повторної збірки: _tools/audio/sources.txt
+
+== Докачане для матеріалів (ENV), усе з polyhaven.com, ліцензія CC0. 1K у res://assets/textures/<назва>/{color,normal,arm}.jpg, 2K (Висока/Ультра) у res://assets/hq/<назва>/ (disp.jpg — висоти для паралаксу)
+old_planks_02 (Rob Tuytel): https://polyhaven.com/a/old_planks_02
+wood_planks_grey (Rob Tuytel): https://polyhaven.com/a/wood_planks_grey
+rust_coarse_01 (Dimitrios Savva, Rico Cilliers): https://polyhaven.com/a/rust_coarse_01
+rusty_metal_04 (Amal Kumar): https://polyhaven.com/a/rusty_metal_04
+bitumen (Rob Tuytel): https://polyhaven.com/a/bitumen
+herringbone_parquet (Jenelle van Heerden, Sergej Majboroda): https://polyhaven.com/a/herringbone_parquet
+damaged_plaster (Amal Kumar): https://polyhaven.com/a/damaged_plaster
+rough_plaster_broken (Rob Tuytel): https://polyhaven.com/a/rough_plaster_broken
+2K-версії наявних наборів у assets/hq/: asphalt_02, bark_brown_02, brick_4, brown_mud_leaves_01, concrete_floor_worn_001, concrete_wall_008, corrugated_iron, cracked_concrete_wall, dirty_concrete, floor_tiles_06, forest_ground_04, forest_leaves_02, green_metal_rust, painted_plaster_wall — ті самі автори на polyhaven.com
+res://assets/textures/fx/* — власні, згенеровані (шум, хмари, іній, скалки скла, туман).
+
+== world/plants (NATURE): земля й кора, зібрані з текстур polyhaven.com, ліцензія CC0
+asphalt_pit_lane: автор Dimitrios Savva, https://polyhaven.com/a/asphalt_pit_lane
+brown_mud_03: автор Rob Tuytel, https://polyhaven.com/a/brown_mud_03
+leaves_forest_ground: автор Dario Barresi, Dimitrios Savva, https://polyhaven.com/a/leaves_forest_ground
+forrest_ground_01: автор Rob Tuytel, https://polyhaven.com/a/forrest_ground_01
+mud_forest: автор eye-candy.xyz, https://polyhaven.com/a/mud_forest
+pine_bark: автор Dimitrios Savva, https://polyhaven.com/a/pine_bark
+Береза (кора), прутики, хвоя, трава, очерет, дальні дерева (world/plants/*.png, bark_birch*) — намальовані власним скриптом _tools/blender/nature_plants.py.
+
+== npc/models, npc/anim (PEOPLE): люди й істоти
+Тіло, шкіра, брови, волосся людей і двох істот: MakeHuman / MPFB (система й базові набори), CC0, http://www.makehumancommunity.org
+Рухи людей (npc/anim/human.res; частина рухів істот у beast.res): Mesh2Motion, Scott Petrovic та співавтори, CC0, https://github.com/scottpetrovic/mesh2motion-app — перенесені на свій скелет; дещо поз і весь рух «тапера» — власні.
+Одяг (перефарбований і зведений в один атлас на людину; ліцензія — за описом набору на makehumancommunity.org):
+  cortu_cargo_pants: автор Cortu, CC0, http://www.makehumancommunity.org/node/2798
+  cortu_jeans_shorts: автор Cortu, CC0, http://www.makehumancommunity.org/node/2800
+  donitz_monk_robe_hood: автор Donitz, CC0, http://www.makehumancommunity.org/node/3235
+  elvs_charity_veil1: автор Elvaerwyn, CC BY 4.0, http://www.makehumancommunity.org/node/2610
+  elvs_hooded_sweat_jacket1: автор Elvaerwyn, CC BY 4.0, http://www.makehumancommunity.org/node/1450
+  elvs_male_flat_cap1: автор Elvaerwyn, CC BY 4.0, http://www.makehumancommunity.org/node/1814
+  janexx_old_female_sweater: автор janexx, CC BY 4.0, http://www.makehumancommunity.org/node/2767
+  mindfront_cardigan_long_open_front: автор Mindfront, CC BY 4.0, http://www.makehumancommunity.org/node/1528
+  mindfront_knitted_hat_01: автор Mindfront, CC BY 4.0, http://www.makehumancommunity.org/node/745
+  mindfront_knitted_sweater_01: автор Mindfront, CC BY 4.0, http://www.makehumancommunity.org/node/660
+  mindfront_lusekofta: автор Mindfront, CC BY 4.0, http://www.makehumancommunity.org/node/1527
+  mindfront_patrol_cap: автор Mindfront, CC BY 4.0, http://www.makehumancommunity.org/node/841
+  mindfront_sherpa_hat: автор Mindfront, CC BY 4.0, http://www.makehumancommunity.org/node/3172
+  rehmanpolanski_viking_boots: автор RehmanPolanski, CC0, http://www.makehumancommunity.org/node/2619
+  toigo_fisherman_sweater: автор MargaretToigo, CC0, http://www.makehumancommunity.org/node/1187
+  toigo_long_full_skirt: автор MargaretToigo, CC0, http://www.makehumancommunity.org/node/1727
+  toigo_wool_pants: автор MargaretToigo, CC0, http://www.makehumancommunity.org/node/1194
+Ватники, вушанка, будівельна каска, картуз листоноші, плитник, сумка, борода, кухоль, гілки, автомат w_rifle_auto.glb: власні скрипти _tools/blender/people_*.py і moments/m0_camp.gd. Пістолет, рушниця, протигаз, крук — полегшені моделі, названі вище в цьому файлі.
+
+== world/geo/school, pump, swamp, camp, mailbox, swallow (ROOMS)
+Моделі: власні скрипти _tools/blender/rooms*.py.
+assets/textures/rooms_atlas (написи, папери, фото, вивіски): намальовано власним скриптом _tools/blender/rooms_tex.py.
+assets/textures/rooms_mural (стінопис у залі): власний малюнок тим самим скриптом; тло — painted_plaster_wall з polyhaven (CC0, названо вище).
+assets/textures/rooms_tarp: перефарбовано з rough_linen (colormass — зйомка, Rico Cilliers — обробка), CC0, https://polyhaven.com/a/rough_linen
+assets/textures/rooms_cloth, rooms_curtain: перефарбовано з caban (colormass — зйомка, Rico Cilliers — обробка), CC0, https://polyhaven.com/a/caban
+assets/textures/wallpaper_living, wallpaper_bed (шпалери четвертої квартири): color — власний малюнок скриптом _tools/wallpaper.py; normal і arm — копія painted_plaster_wall з polyhaven (CC0, названо вище).

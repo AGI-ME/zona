@@ -1,0 +1,17 @@
+**/.godot/
+**/.import/
+**/_dev/
+**/.safe/
+*.exe
+*.pck
+*.zip
+*.log
+*.jsonl
+*.cfg
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+.DS_Store
+Thumbs.db

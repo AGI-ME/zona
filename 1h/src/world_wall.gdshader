@@ -1,0 +1,40 @@
+shader_type spatial;
+uniform sampler2D tc : source_color, filter_linear_mipmap_anisotropic, repeat_enable;
+uniform sampler2D tn : hint_normal, filter_linear_mipmap, repeat_enable;
+uniform sampler2D ta : filter_linear_mipmap, repeat_enable;
+uniform sampler2D tz : filter_linear_mipmap, repeat_enable;
+uniform float s = 0.5;
+uniform vec3 tint : source_color = vec3(1.0);
+uniform float streak = 0.6;
+uniform float rust = 0.0;
+uniform float damp = 0.8;
+uniform float wet = 0.35;
+uniform float metal = 0.0;
+uniform float sat = 1.0;
+uniform float ns = 1.0;
+varying vec3 wp;
+void vertex(){ wp = (MODEL_MATRIX*vec4(VERTEX,1.0)).xyz; }
+void fragment(){
+	vec2 u = UV*s;
+	vec3 a = texture(tc, u).rgb; vec3 arm = texture(ta, u).rgb;
+	a = mix(vec3(dot(a, vec3(.35,.5,.15))), a, sat); vec2 q = UV*ns;
+	float m = texture(tz, q*0.027).r;
+	float m2 = texture(tz, q*0.13+.3).r;
+	float dist = length(VERTEX);
+	float st = texture(tz, vec2(q.x*0.16, q.y*0.021)).r;
+	if (dist < 30.0) st = mix(st*.6+texture(tz, vec2(q.x*0.47, q.y*0.05)+.4).r*.4, st, smoothstep(22.0, 30.0, dist));
+	a *= tint*COLOR.rgb*mix(.62, 1.22, m*.6+m2*.4);
+	float sk = smoothstep(.50,.66,st)*streak;
+	a *= 1.0-sk*.55;
+	float ru = smoothstep(.55,.68,st*.7+m2*.3)*rust;
+	a = mix(a, vec3(.16,.075,.032)*(.6+m2), ru*.75);
+	float d = damp*smoothstep(1.7,0.0,wp.y+(m2-.5)*1.7);
+	a *= 1.0-d*.52; a = mix(a, a*vec3(.90,1.0,.76), d*.6);
+	ALBEDO = a;
+	ROUGHNESS = clamp(arm.g*(1.0-wet*.55)-sk*.18-d*.22, .12, 1.0);
+	METALLIC = metal*arm.b*(1.0-ru);
+	AO = arm.r; AO_LIGHT_AFFECT = .3;
+	SPECULAR = .45;
+	if (dist < 26.0) NORMAL_MAP = mix(texture(tn, u).rgb, vec3(.5,.5,1.0), smoothstep(18.0, 26.0, dist)); else NORMAL_MAP = vec3(.5,.5,1.0);
+	NORMAL_MAP_DEPTH = 1.1;
+}

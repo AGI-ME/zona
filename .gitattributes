@@ -1,0 +1,5 @@
+* -text
+*.gd diff
+*.tscn diff
+*.godot diff
+*.md diff
